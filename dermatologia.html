@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bioesmed - Dermatología</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0F736F;
+      --primary-600: #0F736F;
+      --primary-700: #1C3A7F;
+      --accent: #0F736F;
+      --bg: #f7f6fc;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --shadow: 0 10px 30px rgba(17, 12, 46, .08);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+
+    /* Navbar */
+    header.navbar { position: sticky; top:0; background: rgba(255,255,255,.7); backdrop-filter: blur(10px); border-bottom:1px solid rgba(28,58,127,.15); z-index:1000; }
+    .nav-wrap { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:14px 20px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px; color: var(--primary-700);}
+    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:10px; background: linear-gradient(135deg,var(--primary),var(--primary-700)); box-shadow: var(--shadow);}
+    .brand-mark svg { width:20px; height:20px; fill:#fff; }
+    .nav-links { display:flex; gap:8px; align-items:center; }
+    .nav-links a { padding:10px 14px; border-radius:10px; font-weight:600; color: var(--primary-700); transition: background .3s;}
+    .nav-links a:hover { background: rgba(15,115,111,.08); }
+
+    /* Hero */
+    .hero { max-width:1200px; margin:50px auto 80px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+    .hero h1 { font-size:2.5rem; color: var(--primary-700); margin-bottom:12px; }
+    .hero p { color: var(--muted); font-size:1.05rem; line-height:1.6; }
+    .hero img { width:100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    /* Secciones */
+    section { max-width:1200px; margin:0 auto 60px; padding:0 20px; }
+    section h2 { font-size:2rem; color: var(--primary-700); margin-bottom:24px; text-align:center; }
+
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; }
+    .card { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); overflow:hidden; transition: transform .3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card-body { padding:20px; }
+    .card-body h3 { color: var(--primary); margin-bottom:10px; }
+    .card-body p { line-height:1.5; font-size:0.95rem; }
+
+    footer { background: var(--primary-700); color:white; text-align:center; padding:20px; margin-top:50px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24"><path d="M10.5 3h3a1 1 0 0 1 1 1v3h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-3h-3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V4a1 1 0 0 1 1-1Z"/></svg>
+        </span>
+        Bioesmed
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="dermatologia.html">Dermatología</a>
+        <a href="ortopedia.html">Ortopedia</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Dermatología en Bioesmed</h1>
+      <p>Atendemos tu piel con tratamientos médicos y estéticos de alta calidad, combinando experiencia y tecnología avanzada para mejorar tu salud y apariencia.</p>
+    </div>
+  </section>
+
+  <!-- Tratamientos -->
+  <section>
+    <h2>Tratamientos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="acne.png" alt="Acné">
+        <div class="card-body">
+          <h3>Acné</h3>
+          <p>Tratamiento personalizado con terapias tópicas, orales y procedimientos especializados.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="psoriasis.png" alt="Psoriasis">
+        <div class="card-body">
+          <h3>Psoriasis</h3>
+          <p>Control integral de la psoriasis con seguimiento continuo y terapias avanzadas.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="dermatitis.png" alt="Dermatitis">
+        <div class="card-body">
+          <h3>Dermatitis</h3>
+          <p>Tratamiento de dermatitis y alergias cutáneas para mantener la piel saludable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Procedimientos -->
+  <section>
+    <h2>Procedimientos Estéticos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="laser.png" alt="Láser">
+        <div class="card-body">
+          <h3>Láser Dermatológico</h3>
+          <p>Eliminación de manchas, cicatrices y rejuvenecimiento con tecnología láser de vanguardia.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="peeling.png" alt="Peeling">
+        <div class="card-body">
+          <h3>Peeling Químico</h3>
+          <p>Mejora la textura y luminosidad de la piel mediante exfoliación profesional.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="botox.png" alt="Botox">
+        <div class="card-body">
+          <h3>Toxina Botulínica</h3>
+          <p>Reducción de arrugas y líneas de expresión de manera natural y segura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section>
+    <h2>Servicios</h2>
+    <div class="grid">
+      <div class="card">
+         <div class="card-body">
+          <h3>Consultas Especializadas</h3>
+          <p>Evaluaciones personalizadas por dermatólogos certificados.</p>
+        </div>
+      </div>
+      <div class="card">
+          <div class="card-body">
+          <h3>Prevención y Diagnóstico</h3>
+          <p>Detección temprana de enfermedades cutáneas mediante chequeos regulares.</p>
+        </div>
+      </div>
+      <div class="card">
+         <div class="card-body">
+          <h3>Dermatología Estética</h3>
+          <p>Tratamientos innovadores para mantener la piel saludable y joven.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Bioesmed - Especialistas en Dermatología</p>
+  </footer>
+
+</body>
+</html>

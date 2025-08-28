@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bioesmed - Contacto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0F736F;
+      --primary-600: #138c87;
+      --primary-700: #0c5c59;
+      --accent: #1C3A7F;
+      --bg: #f7f9fb;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --shadow: 0 10px 30px rgba(17, 12, 46, .08);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+
+    /* Navbar */
+    header.navbar { position: sticky; top:0; background: rgba(255,255,255,.7); backdrop-filter: blur(10px); border-bottom:1px solid rgba(12,92,89,.15); z-index:1000; }
+    .nav-wrap { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:14px 20px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px; color: var(--primary-700);}
+    .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:10px; background: linear-gradient(135deg,var(--primary),var(--accent)); box-shadow: var(--shadow);}
+    .brand-mark img { max-width:70%; max-height:70%; object-fit: contain;}
+    .nav-links { display:flex; gap:8px; align-items:center; }
+    .nav-links a { padding:10px 14px; border-radius:10px; font-weight:600; color: var(--accent); transition: background .3s;}
+    .nav-links a:hover { background: rgba(28,58,127,.08); }
+
+    /* Hero */
+    .hero { max-width:1200px; margin:50px auto 60px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:0 20px; }
+    .hero h1 { font-size:2.5rem; color: var(--primary); margin-bottom:12px; }
+    .hero p { color: var(--muted); font-size:1.05rem; line-height:1.6; }
+    .hero img { width:100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    /* Formulario y mapa */
+    section { max-width:1200px; margin:0 auto 60px; padding:0 20px; }
+    section h2 { font-size:2rem; color: var(--primary); margin-bottom:24px; text-align:center; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+    form { background: var(--surface); padding:20px; border-radius: var(--radius); box-shadow: var(--shadow); display:flex; flex-direction:column; gap:15px; }
+    input, textarea { padding:12px; border-radius:10px; border:1px solid #ccc; font-size:1rem; width:100%; }
+    textarea { resize: vertical; min-height:120px; }
+    button { background: var(--primary); color:white; font-weight:600; padding:12px; border:none; border-radius:10px; cursor:pointer; transition: background .3s; }
+    button:hover { background: var(--primary-600); }
+    iframe { width:100%; height:100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    @media(max-width:900px) {
+      .hero, .contact-grid { grid-template-columns:1fr; }
+    }
+
+    footer { background: var(--accent); color:white; text-align:center; padding:20px; margin-top:50px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <img src="logo.png" alt="Logo">
+        </span>
+        Bioesmed
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="dermatologia.html">Dermatología</a>
+        <a href="ortopedia.html">Ortopedia</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Contacto</h1>
+      <p>Comunícate con Bioesmed para agendar tu cita o resolver tus dudas. Nuestro equipo de especialistas está listo para atenderte con profesionalismo y calidez.</p>
+    </div>
+      </section>
+
+  <!-- Formulario y mapa -->
+  <section>
+    <h2>Formulario de Contacto</h2>
+    <div class="contact-grid">
+      <form>
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+        <input type="email" name="email" placeholder="Correo electrónico" required>
+        <input type="tel" name="telefono" placeholder="Teléfono" required>
+        <textarea name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+
+      <!-- Mapa -->
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d954.5836208952879!2d-99.89019295929154!3d16.85934048179777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ca5803c5555555%3A0xeae80a70cec16baf!2sTorre%20M%C3%A9dica%20Papagallo%20S.A.%20de%20C.V.!5e0!3m2!1ses!2smx!4v1756100605437!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>      
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Bioesmed - Contacto</p>
+  </footer>
+
+</body>
+</html>
